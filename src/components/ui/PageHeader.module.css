@@ -1,0 +1,40 @@
+.header {
+    position: relative;
+    padding: var(--space-24) 0;
+    background-color: var(--primary-dark);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    margin-bottom: var(--space-12);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7));
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: var(--space-4);
+}
+
+.subtitle {
+    font-size: 1.25rem;
+    color: var(--surface);
+    opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+}

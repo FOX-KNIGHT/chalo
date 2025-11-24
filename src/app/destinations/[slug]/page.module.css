@@ -1,0 +1,212 @@
+.hero {
+    position: relative;
+    height: 60vh;
+    min-height: 400px;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    padding-bottom: var(--space-12);
+    margin-bottom: var(--space-12);
+}
+
+.heroImage {
+    object-fit: cover;
+}
+
+.heroOverlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+}
+
+.heroContent {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.title {
+    font-size: 3.5rem;
+    margin-bottom: var(--space-2);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: 1.25rem;
+    opacity: 0.9;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+    padding-bottom: var(--space-24);
+}
+
+.section {
+    margin-bottom: var(--space-12);
+}
+
+.sectionTitle {
+    font-size: 1.75rem;
+    margin-bottom: var(--space-6);
+    color: var(--text-main);
+}
+
+.description {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--text-secondary);
+    margin-bottom: var(--space-8);
+}
+
+.subTitle {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-4);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+}
+
+.tag {
+    background-color: var(--surface-alt);
+    padding: var(--space-2) var(--space-4);
+    border-radius: var(--radius-full);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.timeline {
+    border-left: 2px solid var(--border);
+    padding-left: var(--space-8);
+    margin-left: var(--space-4);
+}
+
+.timelineItem {
+    position: relative;
+    margin-bottom: var(--space-8);
+}
+
+.dayBadge {
+    position: absolute;
+    left: -46px;
+    top: 0;
+    background-color: var(--primary);
+    color: white;
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-sm);
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+.timelineTitle {
+    font-size: 1.125rem;
+    margin-bottom: var(--space-2);
+}
+
+.timelineDesc {
+    color: var(--text-secondary);
+}
+
+.bookingCard {
+    position: sticky;
+    top: var(--space-24);
+    padding: var(--space-8);
+}
+
+.priceHeader {
+    margin-bottom: var(--space-4);
+}
+
+.priceLabel {
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+    display: block;
+    margin-bottom: var(--space-1);
+}
+
+.priceWrapper {
+    display: flex;
+    align-items: baseline;
+}
+
+.currency {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-right: 2px;
+}
+
+.price {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.perPerson {
+    color: var(--text-muted);
+    margin-left: var(--space-2);
+}
+
+.ratingRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+    padding-bottom: var(--space-6);
+    border-bottom: 1px solid var(--border);
+}
+
+.star {
+    color: var(--warning);
+}
+
+.ratingVal {
+    font-weight: 700;
+}
+
+.reviewCount {
+    color: var(--text-muted);
+    font-size: 0.875rem;
+}
+
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    margin-bottom: var(--space-8);
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.check {
+    color: var(--success);
+}
+
+.bookLink {
+    display: block;
+    margin-bottom: var(--space-4);
+}
+
+.guarantee {
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+@media (min-width: 1024px) {
+    .grid {
+        grid-template-columns: 2fr 1fr;
+    }
+}

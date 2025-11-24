@@ -1,0 +1,36 @@
+.container {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+}
+
+.label {
+    font-weight: 600;
+    color: var(--text-main);
+    font-size: 0.875rem;
+}
+
+.buttons {
+    display: flex;
+    gap: var(--space-2);
+}
+
+.btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: none;
+    color: var(--text-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--surface-alt);
+    color: var(--primary);
+    border-color: var(--primary);
+}

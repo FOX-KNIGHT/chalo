@@ -1,0 +1,128 @@
+.post {
+    padding: 0;
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-4);
+}
+
+.authorInfo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: var(--surface-alt);
+}
+
+.avatarImg {
+    object-fit: cover;
+}
+
+.authorNameRow {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.authorName {
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.verifiedBadge {
+    font-size: 0.625rem;
+    padding: 1px 6px;
+}
+
+.timestamp {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.moreBtn {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: var(--space-2);
+    border-radius: 50%;
+}
+
+.moreBtn:hover {
+    background-color: var(--surface-alt);
+}
+
+.content {
+    padding: 0 var(--space-4) var(--space-4);
+}
+
+.text {
+    margin-bottom: var(--space-4);
+    line-height: 1.5;
+    color: var(--text-main);
+}
+
+.imageWrapper {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin-bottom: var(--space-4);
+}
+
+.postImage {
+    object-fit: cover;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.tag {
+    color: var(--primary);
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.footer {
+    display: flex;
+    border-top: 1px solid var(--border);
+    padding: var(--space-2) var(--space-4);
+}
+
+.actionBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    background: none;
+    border: none;
+    padding: var(--space-3);
+    color: var(--text-secondary);
+    cursor: pointer;
+    border-radius: var(--radius-md);
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.actionBtn:hover {
+    background-color: var(--surface-alt);
+}
+
+.liked {
+    color: var(--error);
+}

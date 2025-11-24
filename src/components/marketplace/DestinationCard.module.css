@@ -1,0 +1,106 @@
+.card {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.imageWrapper {
+    position: relative;
+    height: 220px;
+    width: 100%;
+}
+
+.image {
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover .image {
+    transform: scale(1.05);
+}
+
+.priceTag {
+    position: absolute;
+    bottom: var(--space-4);
+    right: var(--space-4);
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-md);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.priceLabel {
+    font-size: 0.75rem;
+    opacity: 0.8;
+}
+
+.priceValue {
+    font-weight: 700;
+    font-size: 1.125rem;
+}
+
+.content {
+    padding: var(--space-4);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: var(--space-2);
+}
+
+.name {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.rating {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: 0.875rem;
+}
+
+.starIcon {
+    color: var(--warning);
+}
+
+.ratingValue {
+    font-weight: 600;
+}
+
+.reviewCount {
+    color: var(--text-muted);
+}
+
+.location {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin-bottom: var(--space-6);
+}
+
+.pinIcon {
+    color: var(--primary);
+}
+
+.footer {
+    margin-top: auto;
+}
+
+.link {
+    width: 100%;
+    display: block;
+}

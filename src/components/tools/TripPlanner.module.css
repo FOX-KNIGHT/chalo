@@ -1,0 +1,194 @@
+.planner {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+    background-color: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    min-height: 600px;
+}
+
+.sidebar {
+    background-color: var(--surface);
+    padding: var(--space-6);
+    border-bottom: 1px solid var(--border);
+}
+
+.sidebarTitle {
+    font-size: 1.125rem;
+    margin-bottom: var(--space-4);
+    color: var(--text-secondary);
+}
+
+.dayList {
+    display: flex;
+    gap: var(--space-2);
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+}
+
+.dayButton {
+    background: none;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: var(--space-3) var(--space-4);
+    text-align: left;
+    cursor: pointer;
+    min-width: 120px;
+    transition: all 0.2s;
+    background-color: var(--background);
+}
+
+.dayButton:hover {
+    border-color: var(--primary);
+}
+
+.activeDay {
+    background-color: var(--primary-light);
+    border-color: var(--primary);
+    color: var(--primary-dark);
+}
+
+.activityCount {
+    display: block;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+    margin-top: var(--space-1);
+}
+
+.activeDay .activityCount {
+    color: var(--primary-dark);
+    opacity: 0.8;
+}
+
+.addDayBtn {
+    white-space: nowrap;
+}
+
+.mainContent {
+    flex: 1;
+    padding: var(--space-6);
+}
+
+.dayHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--space-6);
+}
+
+.activityList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.emptyState {
+    text-align: center;
+    padding: var(--space-12);
+    color: var(--text-secondary);
+    background-color: var(--surface);
+    border-radius: var(--radius-lg);
+    border: 2px dashed var(--border);
+}
+
+.emptyState p {
+    margin-bottom: var(--space-4);
+}
+
+.activityCard {
+    display: flex;
+    align-items: center;
+    padding: var(--space-4);
+    gap: var(--space-4);
+}
+
+.dragHandle {
+    color: var(--text-muted);
+    cursor: grab;
+}
+
+.activityInfo {
+    flex: 1;
+}
+
+.activityTitle {
+    font-size: 1rem;
+    margin-bottom: var(--space-1);
+}
+
+.activityMeta {
+    display: flex;
+    gap: var(--space-4);
+    font-size: 0.875rem;
+    color: var(--text-secondary);
+}
+
+.metaItem {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.deleteBtn {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: var(--space-2);
+    border-radius: var(--radius-sm);
+}
+
+.deleteBtn:hover {
+    background-color: var(--error);
+    color: white;
+}
+
+.addForm {
+    padding: var(--space-4);
+    border: 2px dashed var(--primary);
+    background-color: var(--surface);
+}
+
+.input {
+    width: 100%;
+    padding: var(--space-2) var(--space-3);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-3);
+    font-size: 0.875rem;
+}
+
+.formRow {
+    display: flex;
+    gap: var(--space-3);
+    margin-bottom: var(--space-3);
+}
+
+.formActions {
+    display: flex;
+    gap: var(--space-2);
+}
+
+@media (min-width: 768px) {
+    .planner {
+        flex-direction: row;
+    }
+
+    .sidebar {
+        width: 250px;
+        border-bottom: none;
+        border-right: 1px solid var(--border);
+        padding-right: var(--space-4);
+    }
+
+    .dayList {
+        flex-direction: column;
+        overflow-x: visible;
+    }
+
+    .dayButton {
+        width: 100%;
+    }
+}

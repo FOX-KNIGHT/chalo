@@ -1,0 +1,53 @@
+.accordion {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.item {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    background-color: var(--background);
+}
+
+.trigger {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space-4);
+    background: none;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    color: var(--text-main);
+    transition: background-color 0.2s;
+}
+
+.trigger:hover {
+    background-color: var(--surface);
+}
+
+.title {
+    font-weight: 600;
+    font-size: 1.125rem;
+}
+
+.content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+    background-color: var(--surface);
+}
+
+.open {
+    max-height: 500px;
+    /* Adjust based on content needs */
+}
+
+.innerContent {
+    padding: var(--space-4);
+    color: var(--text-secondary);
+    line-height: 1.6;
+}

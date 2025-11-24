@@ -1,0 +1,41 @@
+.card {
+    position: sticky;
+    top: var(--space-24);
+}
+
+.title {
+    font-size: 1.25rem;
+    margin-bottom: var(--space-6);
+    padding-bottom: var(--space-4);
+    border-bottom: 1px solid var(--border);
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: var(--space-3);
+    font-size: 0.875rem;
+}
+
+.label {
+    color: var(--text-secondary);
+}
+
+.value {
+    font-weight: 500;
+    color: var(--text-main);
+    text-align: right;
+}
+
+.divider {
+    height: 1px;
+    background-color: var(--border);
+    margin: var(--space-4) 0;
+}
+
+.total {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 0;
+}
