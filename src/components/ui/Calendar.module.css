@@ -1,0 +1,135 @@
+.calendar {
+    background: var(--bg-main);
+    border-radius: var(--border-radius-lg);
+    padding: var(--space-4);
+    box-shadow: var(--shadow-md);
+    max-width: 400px;
+    width: 100%;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--space-4);
+}
+
+.monthYear {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-main);
+    margin: 0;
+}
+
+.navButton {
+    background: transparent;
+    border: none;
+    padding: var(--space-2);
+    cursor: pointer;
+    color: var(--text-secondary);
+    border-radius: var(--border-radius-md);
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navButton:hover {
+    background: var(--bg-secondary);
+    color: var(--color-primary);
+}
+
+.weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: var(--space-1);
+    margin-bottom: var(--space-2);
+}
+
+.weekday {
+    text-align: center;
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-secondary);
+    padding: var(--space-2);
+}
+
+.days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: var(--space-1);
+}
+
+.emptyDay {
+    aspect-ratio: 1;
+}
+
+.day {
+    aspect-ratio: 1;
+    border: none;
+    background: transparent;
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-main);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.day:hover:not(.disabled) {
+    background: var(--bg-secondary);
+    color: var(--color-primary);
+    transform: scale(1.05);
+}
+
+.day.selected {
+    background: var(--color-primary);
+    color: var(--text-inverse);
+    font-weight: var(--font-weight-bold);
+}
+
+.day.inRange {
+    background: rgba(29, 127, 219, 0.1);
+    color: var(--color-primary);
+}
+
+.day.disabled {
+    color: var(--text-light);
+    cursor: not-allowed;
+    opacity: 0.4;
+}
+
+.selectedRange {
+    margin-top: var(--space-4);
+    padding: var(--space-3);
+    background: var(--bg-secondary);
+    border-radius: var(--border-radius-md);
+    text-align: center;
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    font-weight: var(--font-weight-medium);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .calendar {
+        padding: var(--space-3);
+    }
+
+    .monthYear {
+        font-size: var(--font-size-base);
+    }
+
+    .day {
+        font-size: var(--font-size-xs);
+    }
+
+    .weekday {
+        font-size: var(--font-size-xs);
+        padding: var(--space-1);
+    }
+}

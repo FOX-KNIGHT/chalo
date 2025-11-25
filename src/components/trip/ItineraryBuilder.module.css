@@ -1,0 +1,320 @@
+.container {
+    background: var(--bg-main);
+    border-radius: var(--border-radius-lg);
+    padding: var(--space-6);
+    box-shadow: var(--shadow-md);
+}
+
+.header {
+    margin-bottom: var(--space-6);
+}
+
+.title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--text-main);
+    margin: 0 0 var(--space-2) 0;
+}
+
+.subtitle {
+    font-size: var(--font-size-base);
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.dayTabs {
+    display: flex;
+    gap: var(--space-2);
+    margin-bottom: var(--space-6);
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+}
+
+.dayTab {
+    padding: var(--space-3) var(--space-5);
+    border: 2px solid var(--color-gray-200);
+    background: var(--bg-main);
+    border-radius: var(--border-radius-md);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-medium);
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+    position: relative;
+}
+
+.dayTab:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.dayTab.active {
+    background: var(--color-primary);
+    border-color: var(--color-primary);
+    color: var(--text-inverse);
+}
+
+.activityCount {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--color-secondary);
+    color: var(--text-inverse);
+    border-radius: var(--border-radius-full);
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-bold);
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+}
+
+.panelTitle {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-main);
+    margin: 0 0 var(--space-4) 0;
+}
+
+.activitiesPanel {
+    border-right: 1px solid var(--color-gray-200);
+    padding-right: var(--space-6);
+}
+
+.activityList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    max-height: 600px;
+    overflow-y: auto;
+    padding-right: var(--space-2);
+}
+
+.activityCard {
+    padding: var(--space-4);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--border-radius-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-3);
+    transition: all var(--transition-fast);
+}
+
+.activityCard:hover {
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.activityInfo {
+    flex: 1;
+}
+
+.activityName {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-main);
+    margin: 0 0 var(--space-2) 0;
+}
+
+.activityDesc {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin: 0 0 var(--space-3) 0;
+    line-height: 1.5;
+}
+
+.activityMeta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    align-items: center;
+}
+
+.metaItem {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+}
+
+.categoryBadge {
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-xs);
+    font-weight: var(--font-weight-medium);
+    text-transform: capitalize;
+}
+
+.categoryBadge.adventure {
+    background: rgba(255, 107, 53, 0.1);
+    color: var(--color-secondary);
+}
+
+.categoryBadge.culture {
+    background: rgba(29, 127, 219, 0.1);
+    color: var(--color-primary);
+}
+
+.categoryBadge.relaxation {
+    background: rgba(0, 168, 120, 0.1);
+    color: var(--color-success);
+}
+
+.categoryBadge.food {
+    background: rgba(247, 147, 30, 0.1);
+    color: var(--color-accent);
+}
+
+.categoryBadge.sightseeing {
+    background: rgba(107, 114, 128, 0.1);
+    color: var(--color-gray-600);
+}
+
+.itineraryPanel {
+    padding-left: var(--space-6);
+}
+
+.scheduleList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+.scheduleItem {
+    padding: var(--space-4);
+    background: var(--bg-secondary);
+    border-radius: var(--border-radius-md);
+    display: flex;
+    gap: var(--space-3);
+    align-items: flex-start;
+}
+
+.timeInputs {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    flex-shrink: 0;
+}
+
+.timeInput {
+    padding: var(--space-2);
+    border: 1px solid var(--color-gray-300);
+    border-radius: var(--border-radius-sm);
+    font-size: var(--font-size-sm);
+    font-family: inherit;
+    width: 80px;
+}
+
+.timeSeparator {
+    color: var(--text-secondary);
+}
+
+.scheduleInfo {
+    flex: 1;
+}
+
+.scheduleName {
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    color: var(--text-main);
+    margin: 0 0 var(--space-1) 0;
+}
+
+.scheduleNotes {
+    font-size: var(--font-size-sm);
+    color: var(--text-secondary);
+    margin: 0;
+    line-height: 1.5;
+}
+
+.removeButton {
+    background: transparent;
+    border: none;
+    padding: var(--space-2);
+    cursor: pointer;
+    color: var(--color-error);
+    border-radius: var(--border-radius-sm);
+    transition: all var(--transition-fast);
+    flex-shrink: 0;
+}
+
+.removeButton:hover {
+    background: rgba(230, 57, 70, 0.1);
+}
+
+.emptyState {
+    text-align: center;
+    padding: var(--space-12) var(--space-6);
+    color: var(--text-secondary);
+}
+
+.emptyState p {
+    margin: 0;
+}
+
+.emptyHint {
+    font-size: var(--font-size-sm);
+    margin-top: var(--space-2) !important;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .activitiesPanel {
+        border-right: none;
+        border-bottom: 1px solid var(--color-gray-200);
+        padding-right: 0;
+        padding-bottom: var(--space-6);
+    }
+
+    .itineraryPanel {
+        padding-left: 0;
+        padding-top: var(--space-6);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: var(--space-4);
+    }
+
+    .title {
+        font-size: var(--font-size-xl);
+    }
+
+    .dayTabs {
+        gap: var(--space-1);
+    }
+
+    .dayTab {
+        padding: var(--space-2) var(--space-3);
+        font-size: var(--font-size-sm);
+    }
+
+    .activityCard {
+        flex-direction: column;
+    }
+
+    .scheduleItem {
+        flex-direction: column;
+    }
+
+    .timeInputs {
+        width: 100%;
+    }
+}
